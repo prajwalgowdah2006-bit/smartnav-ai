@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="wallGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="floorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Ceiling & Upper Walls -->
+  <rect width="600" height="230" fill="url(#wallGrad)" />
+
+  <!-- Perspective Hallway / Corridor Lines -->
+  <polygon points="0,0 120,80 120,230 0,270" fill="#111827" opacity="0.7"/>
+  <polygon points="600,0 480,80 480,230 600,270" fill="#111827" opacity="0.7"/>
+  
+  <!-- Ceiling Light Panels -->
+  <rect x="220" y="20" width="160" height="15" rx="4" fill="#e0f2fe" opacity="0.85" filter="url(#glow)"/>
+  <rect x="250" y="55" width="100" height="10" rx="3" fill="#e0f2fe" opacity="0.7" />
+  <rect x="270" y="80" width="60" height="8" rx="2" fill="#e0f2fe" opacity="0.5" />
+
+  <!-- Floor Plane with Reflective Finish -->
+  <polygon points="0,270 120,230 480,230 600,270 600,380 0,380" fill="url(#floorGrad)"/>
+  <line x1="300" y1="230" x2="300" y2="380" stroke="#334155" stroke-width="1.5" stroke-dasharray="6,4" />
+  <line x1="120" y1="230" x2="0" y2="380" stroke="#334155" stroke-width="1" />
+  <line x1="480" y1="230" x2="600" y2="380" stroke="#334155" stroke-width="1" />
+
+  <!-- Directional Guiding Path on Floor -->
+  <polygon points="270,380 288,240 312,240 330,380" fill="#0284c7" opacity="0.18" />
+  <path d="M 300 360 L 300 250" stroke="#38bdf8" stroke-width="3" stroke-dasharray="10,6" filter="url(#glow)"/>
+  <polygon points="300,240 293,252 307,252" fill="#38bdf8" />
+
+  <!-- Center Door / Portal / Entrance Frame -->
+  <rect x="190" y="90" width="220" height="140" rx="6" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <rect x="202" y="102" width="94" height="128" rx="3" fill="#0f172a" stroke="#334155"/>
+  <rect x="304" y="102" width="94" height="128" rx="3" fill="#0f172a" stroke="#334155"/>
+  <!-- Glass Reflections -->
+  <line x1="210" y1="110" x2="280" y2="220" stroke="#ffffff" stroke-width="1.5" opacity="0.15"/>
+  <line x1="312" y1="110" x2="382" y2="220" stroke="#ffffff" stroke-width="1.5" opacity="0.15"/>
+  <!-- Door Handles -->
+  <rect x="286" y="160" width="4" height="24" rx="2" fill="#94a3b8"/>
+  <rect x="310" y="160" width="4" height="24" rx="2" fill="#94a3b8"/>
+
+  <!-- Official Architectural Signboard above Portal -->
+  <g transform="translate(160, 50)">
+    <rect width="280" height="34" rx="5" fill="#0b1329" stroke="#a855f7" stroke-width="2" filter="url(#glow)"/>
+    <text x="140" y="22" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#f8fafc" text-anchor="middle" letter-spacing="1.2">PHYSICS DEPARTMENT (B-205)</text>
+  </g>
+
+  <!-- Visual Feature Icon or Stamp -->
+  <g transform="translate(275, 130)">
+    <path d="M 21 12 L 29 12 L 29 20 L 37 34 A 4 4 0 0 1 33 38 L 17 38 A 4 4 0 0 1 13 34 L 21 20 Z" fill="none" stroke="#ec4899" stroke-width="2"/>
+  </g>
+
+  <!-- Bottom Navigation HUD Tag -->
+  <g transform="translate(20, 315)">
+    <rect width="560" height="50" rx="8" fill="#090d16" fill-opacity="0.9" stroke="#334155" stroke-width="1.5"/>
+    <circle cx="26" cy="25" r="5" fill="#a855f7" filter="url(#glow)"/>
+    <text x="44" y="23" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Physics Department (B-205)</text>
+    <text x="44" y="40" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#94a3b8">2nd Floor, B-Block (Faculty & HOD Office)</text>
+    <rect x="440" y="14" width="100" height="24" rx="4" fill="url(#badgeGrad)"/>
+    <text x="490" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="700" fill="#090d16" text-anchor="middle">VVIET VERIFIED</text>
+  </g>
+</svg>

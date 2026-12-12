@@ -1,0 +1,104 @@
+{
+  "viewBox": "0 0 1000 620",
+  "floors": {
+    "0": {
+      "name": "Ground Floor (C-Block Classrooms & Foyer)",
+      "rooms": [
+        { "id": "MAIN_GATE_GROUND", "name": "VVIET Main Portico", "roomNumber": "G-PORTICO", "x": 420, "y": 510, "w": 160, "h": 70, "color": "#0ea5e9", "textColor": "#ffffff", "icon": "door-open" },
+        { "id": "RECEPTION_G01", "name": "Helpdesk & Reception", "roomNumber": "G-01", "x": 420, "y": 350, "w": 160, "h": 70, "color": "#1e293b", "textColor": "#38bdf8", "icon": "info" },
+        { "id": "AUDITORIUM_G05", "name": "Visvesvaraya Auditorium", "roomNumber": "G-05", "x": 60, "y": 330, "w": 220, "h": 150, "color": "#1e293b", "textColor": "#f59e0b", "icon": "theater" },
+        { "id": "STAIRS_WEST_G", "name": "West Staircase (B-Block)", "roomNumber": "ST-W-G", "x": 110, "y": 190, "w": 100, "h": 80, "color": "#334155", "textColor": "#a5b4fc", "icon": "stairs" },
+        { "id": "EMERGENCY_EXIT_G_WEST", "name": "Fire Exit West", "roomNumber": "EXIT-W", "x": 30, "y": 270, "w": 60, "h": 50, "color": "#991b1b", "textColor": "#fecaca", "icon": "emergency" },
+        { "id": "CSE_C001", "name": "CSE Classroom", "roomNumber": "C-001", "x": 710, "y": 170, "w": 110, "h": 85, "color": "#1e293b", "textColor": "#38bdf8", "icon": "book-open" },
+        { "id": "ISE_C002", "name": "ISE Classroom", "roomNumber": "C-002", "x": 840, "y": 170, "w": 110, "h": 85, "color": "#1e293b", "textColor": "#38bdf8", "icon": "book-open" },
+        { "id": "EEE_C003", "name": "EEE Classroom", "roomNumber": "C-003", "x": 710, "y": 340, "w": 110, "h": 85, "color": "#1e293b", "textColor": "#38bdf8", "icon": "book-open" },
+        { "id": "ECE_C004", "name": "ECE Classroom", "roomNumber": "C-004", "x": 840, "y": 340, "w": 110, "h": 85, "color": "#1e293b", "textColor": "#38bdf8", "icon": "book-open" },
+        { "id": "STAIRS_EAST_G", "name": "East Staircase (C-Block)", "roomNumber": "ST-E-G", "x": 660, "y": 190, "w": 40, "h": 60, "color": "#334155", "textColor": "#a5b4fc", "icon": "stairs" },
+        { "id": "EMERGENCY_EXIT_G_EAST", "name": "C-Block Fire Exit", "roomNumber": "EXIT-E", "x": 920, "y": 270, "w": 60, "h": 50, "color": "#991b1b", "textColor": "#fecaca", "icon": "emergency" },
+        { "id": "CANTEEN_G20", "name": "Campus Canteen", "roomNumber": "G-20", "x": 660, "y": 460, "w": 220, "h": 90, "color": "#1e293b", "textColor": "#10b981", "icon": "coffee" },
+        { "id": "PARKING_GATE_G", "name": "Parking Plaza Gate", "roomNumber": "P-01", "x": 160, "y": 500, "w": 180, "h": 60, "color": "#1e293b", "textColor": "#94a3b8", "icon": "car" },
+        { "id": "ELEVATOR_G", "name": "Central Elevator", "roomNumber": "LIFT-G", "x": 460, "y": 180, "w": 80, "h": 55, "color": "#1e3a8a", "textColor": "#60a5fa", "icon": "elevator" },
+        { "id": "WASHROOM_G_M", "name": "Men Restroom", "roomNumber": "G-WR-M", "x": 370, "y": 100, "w": 90, "h": 60, "color": "#1e293b", "textColor": "#38bdf8", "icon": "restroom" },
+        { "id": "WASHROOM_G_F", "name": "Women Restroom", "roomNumber": "G-WR-F", "x": 540, "y": 100, "w": 90, "h": 60, "color": "#1e293b", "textColor": "#f472b6", "icon": "restroom" }
+      ],
+      "corridors": [
+        { "d": "M 500 510 L 500 230" },
+        { "d": "M 500 300 L 90 300" },
+        { "d": "M 500 300 L 920 300" },
+        { "d": "M 700 170 L 700 420" },
+        { "d": "M 500 480 L 760 480" },
+        { "d": "M 500 480 L 260 480" },
+        { "d": "M 500 180 L 500 130 L 410 130" },
+        { "d": "M 500 130 L 590 130" }
+      ]
+    },
+    "1": {
+      "name": "1st Floor (A-Block CAED & B-Block Physics Lab)",
+      "rooms": [
+        { "id": "CAED_DEPT_A107", "name": "CAED Dept / Design Lab", "roomNumber": "A-107", "x": 70, "y": 330, "w": 200, "h": 140, "color": "#1e293b", "textColor": "#38bdf8", "icon": "compass" },
+        { "id": "PHYSICS_LAB_B105", "name": "Physics Laboratory", "roomNumber": "B-105", "x": 290, "y": 360, "w": 140, "h": 110, "color": "#1e293b", "textColor": "#a855f7", "icon": "flask" },
+        { "id": "STAIRS_WEST_1", "name": "West Staircase", "roomNumber": "ST-W-1", "x": 110, "y": 190, "w": 100, "h": 80, "color": "#334155", "textColor": "#a5b4fc", "icon": "stairs" },
+        { "id": "LIBRARY_FLOOR_1", "name": "VVIET Central Library", "roomNumber": "B-120", "x": 680, "y": 320, "w": 240, "h": 160, "color": "#1e293b", "textColor": "#f59e0b", "icon": "library" },
+        { "id": "STAIRS_EAST_1", "name": "East Staircase", "roomNumber": "ST-E-1", "x": 660, "y": 190, "w": 40, "h": 60, "color": "#334155", "textColor": "#a5b4fc", "icon": "stairs" },
+        { "id": "ELEVATOR_1", "name": "Central Elevator", "roomNumber": "LIFT-1", "x": 460, "y": 180, "w": 80, "h": 55, "color": "#1e3a8a", "textColor": "#60a5fa", "icon": "elevator" },
+        { "id": "WASHROOM_1_M", "name": "Men Restroom", "roomNumber": "1-WR-M", "x": 370, "y": 100, "w": 90, "h": 60, "color": "#1e293b", "textColor": "#38bdf8", "icon": "restroom" },
+        { "id": "WASHROOM_1_F", "name": "Women Restroom", "roomNumber": "1-WR-F", "x": 540, "y": 100, "w": 90, "h": 60, "color": "#1e293b", "textColor": "#f472b6", "icon": "restroom" }
+      ],
+      "corridors": [
+        { "d": "M 500 390 L 500 230" },
+        { "d": "M 500 300 L 160 300" },
+        { "d": "M 500 300 L 840 300" },
+        { "d": "M 500 180 L 500 130 L 410 130" },
+        { "d": "M 500 130 L 590 130" },
+        { "d": "M 300 300 L 300 380" }
+      ]
+    },
+    "2": {
+      "name": "2nd Floor (Computing Labs & ECE Dept)",
+      "rooms": [
+        { "id": "C_PROG_LAB_B201", "name": "C Programming Lab", "roomNumber": "B-201", "x": 70, "y": 330, "w": 180, "h": 120, "color": "#1e293b", "textColor": "#38bdf8", "icon": "cpu" },
+        { "id": "MICROCONTROLLER_LAB_B203", "name": "Microcontroller Lab", "roomNumber": "B-203", "x": 270, "y": 370, "w": 140, "h": 90, "color": "#1e293b", "textColor": "#10b981", "icon": "cpu" },
+        { "id": "DSP_LAB_B204", "name": "DSP Laboratory", "roomNumber": "B-204", "x": 70, "y": 130, "w": 180, "h": 85, "color": "#1e293b", "textColor": "#ec4899", "icon": "radio" },
+        { "id": "PHYSICS_DEPT_B205", "name": "Physics Department", "roomNumber": "B-205", "x": 270, "y": 130, "w": 140, "h": 85, "color": "#1e293b", "textColor": "#a855f7", "icon": "flask" },
+        { "id": "STAIRS_WEST_2", "name": "West Staircase", "roomNumber": "ST-W-2", "x": 110, "y": 220, "w": 80, "h": 70, "color": "#334155", "textColor": "#a5b4fc", "icon": "stairs" },
+        { "id": "EMERGENCY_EXIT_2_WEST", "name": "Fire Escape Exit", "roomNumber": "EXIT-W2", "x": 30, "y": 270, "w": 50, "h": 50, "color": "#991b1b", "textColor": "#fecaca", "icon": "emergency" },
+        { "id": "ECE_DEPT_C201", "name": "ECE Department", "roomNumber": "C-201", "x": 700, "y": 330, "w": 220, "h": 150, "color": "#1e293b", "textColor": "#38bdf8", "icon": "radio" },
+        { "id": "STAIRS_EAST_2", "name": "East Staircase", "roomNumber": "ST-E-2", "x": 660, "y": 190, "w": 40, "h": 60, "color": "#334155", "textColor": "#a5b4fc", "icon": "stairs" },
+        { "id": "ELEVATOR_2", "name": "Central Elevator", "roomNumber": "LIFT-2", "x": 460, "y": 180, "w": 80, "h": 55, "color": "#1e3a8a", "textColor": "#60a5fa", "icon": "elevator" },
+        { "id": "WASHROOM_2_M", "name": "Men Restroom", "roomNumber": "2-WR-M", "x": 370, "y": 100, "w": 90, "h": 60, "color": "#1e293b", "textColor": "#38bdf8", "icon": "restroom" },
+        { "id": "WASHROOM_2_F", "name": "Women Restroom", "roomNumber": "2-WR-F", "x": 540, "y": 100, "w": 90, "h": 60, "color": "#1e293b", "textColor": "#f472b6", "icon": "restroom" }
+      ],
+      "corridors": [
+        { "d": "M 500 410 L 500 230" },
+        { "d": "M 500 300 L 80 300" },
+        { "d": "M 500 300 L 840 300" },
+        { "d": "M 300 130 L 300 410" },
+        { "d": "M 500 180 L 500 130 L 410 130" },
+        { "d": "M 500 130 L 590 130" }
+      ]
+    },
+    "3": {
+      "name": "3rd Floor (Mathematics Dept & Advanced Labs)",
+      "rooms": [
+        { "id": "MATHS_LAB_B302", "name": "Maths Modeling Lab", "roomNumber": "B-302", "x": 70, "y": 340, "w": 180, "h": 120, "color": "#1e293b", "textColor": "#38bdf8", "icon": "cpu" },
+        { "id": "CAED_LAB_B302", "name": "CAED CAD Lab", "roomNumber": "B-302A", "x": 270, "y": 370, "w": 140, "h": 90, "color": "#1e293b", "textColor": "#10b981", "icon": "compass" },
+        { "id": "SOFTSKILLS_LAB_B302", "name": "Soft Skills Lab", "roomNumber": "B-302B", "x": 70, "y": 130, "w": 180, "h": 85, "color": "#1e293b", "textColor": "#f59e0b", "icon": "mic" },
+        { "id": "STAIRS_WEST_3", "name": "West Staircase", "roomNumber": "ST-W-3", "x": 110, "y": 220, "w": 80, "h": 70, "color": "#334155", "textColor": "#a5b4fc", "icon": "stairs" },
+        { "id": "EMERGENCY_EXIT_3_WEST", "name": "Fire Escape Exit", "roomNumber": "EXIT-W3", "x": 30, "y": 270, "w": 50, "h": 50, "color": "#991b1b", "textColor": "#fecaca", "icon": "emergency" },
+        { "id": "MATHS_DEPT_B307", "name": "Mathematics Department", "roomNumber": "B-307", "x": 700, "y": 330, "w": 220, "h": 150, "color": "#1e293b", "textColor": "#f43f5e", "icon": "award" },
+        { "id": "STAIRS_EAST_3", "name": "East Staircase", "roomNumber": "ST-E-3", "x": 660, "y": 190, "w": 40, "h": 60, "color": "#334155", "textColor": "#a5b4fc", "icon": "stairs" },
+        { "id": "ELEVATOR_3", "name": "Central Elevator", "roomNumber": "LIFT-3", "x": 460, "y": 180, "w": 80, "h": 55, "color": "#1e3a8a", "textColor": "#60a5fa", "icon": "elevator" },
+        { "id": "WASHROOM_3_M", "name": "Men Restroom", "roomNumber": "3-WR-M", "x": 370, "y": 100, "w": 90, "h": 60, "color": "#1e293b", "textColor": "#38bdf8", "icon": "restroom" },
+        { "id": "WASHROOM_3_F", "name": "Women Restroom", "roomNumber": "3-WR-F", "x": 540, "y": 100, "w": 90, "h": 60, "color": "#1e293b", "textColor": "#f472b6", "icon": "restroom" }
+      ],
+      "corridors": [
+        { "d": "M 500 410 L 500 230" },
+        { "d": "M 500 300 L 80 300" },
+        { "d": "M 500 300 L 840 300" },
+        { "d": "M 300 130 L 300 410" },
+        { "d": "M 500 180 L 500 130 L 410 130" },
+        { "d": "M 500 130 L 590 130" }
+      ]
+    }
+  }
+}

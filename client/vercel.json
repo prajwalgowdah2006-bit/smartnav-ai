@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://smartnav-ai-backend.onrender.com/api/:path*"
+    },
+    {
+      "source": "/assets/:path*",
+      "destination": "https://smartnav-ai-backend.onrender.com/assets/:path*"
+    }
+  ]
+}
